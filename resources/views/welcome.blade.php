@@ -216,6 +216,39 @@
             @endif
         </div>
     </div>
+    {{-- navbar bottom --}}
+    <div
+        class="fixed bottom-0 left-0 z-50 w-full h-16 sm:h-20 bg-white/90 backdrop-blur-md border-t border-emerald-100 shadow-[0_-4px_20px_rgba(16,185,129,0.06)]">
+        <div class="grid h-full max-w-lg grid-cols-3 mx-auto font-medium">
+
+            <a href="/"
+                class="inline-flex flex-col items-center justify-center px-5 hover:bg-emerald-50/50 transition-all duration-300 {{ request()->is('/') ? 'text-emerald-600' : 'text-stone-400 hover:text-emerald-500' }}">
+                <svg class="w-6 h-6 sm:w-7 sm:h-7 mb-1 {{ request()->is('/') ? 'fill-emerald-100 stroke-emerald-600' : 'fill-none stroke-currentColor' }}"
+                    stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6">
+                    </path>
+                </svg>
+                <span class="text-[10px] sm:text-xs font-bold tracking-wide">Beranda</span>
+            </a>
+
+            <a href="{{ route('leaderboard') }}"
+                class="inline-flex flex-col items-center justify-center px-5 hover:bg-emerald-50/50 transition-all duration-300 {{ request()->routeIs('leaderboard') ? 'text-amber-600' : 'text-stone-400 hover:text-amber-500' }}">
+                <svg class="w-6 h-6 sm:w-7 sm:h-7 mb-1 {{ request()->routeIs('leaderboard') ? 'fill-amber-100 stroke-amber-600' : 'fill-none stroke-currentColor' }}"
+                    stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z">
+                    </path>
+                </svg>
+                <span class="text-[10px] sm:text-xs font-bold tracking-wide">Peringkat</span>
+            </a>
+
+            {{-- more navigation --}}
+        </div>
+    </div>
+    {{-- copyright by - hera --}}
 </body>
 
 </html>

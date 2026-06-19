@@ -25,9 +25,9 @@ class AdminPanelProvider extends PanelProvider
         return $panel
             ->default()
             ->id('admin')
-            ->brandName('Welcome Angga Senseii')
+            ->brandName('ようこそ先生！')
             ->spa()
-            ->path('admin')
+            ->path('angga')
             ->login()
             ->colors([
                 'primary' => Color::Blue,
